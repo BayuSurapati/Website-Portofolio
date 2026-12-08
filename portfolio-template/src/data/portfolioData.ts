@@ -49,7 +49,7 @@ const SHARED = {
     linkedin: "https://www.linkedin.com/in/nyoman-bayu-surapati/",
     instagram: "https://www.instagram.com/bayusurapati123/",
     whatsapp: "https://wa.me/6287761574626",
-    website: "https://example.com",
+    website: "https://www.miraiistudio.com/",
     // EDIT DI SINI: Halaman itch.io Anda (tampil sebagai tombol di footer).
     itch: "https://jeanmeme.itch.io",
   },
