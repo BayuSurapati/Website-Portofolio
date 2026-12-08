@@ -239,7 +239,7 @@ export const portfolioData: PortfolioData = {
           summary: "Game simulasi pengelolaan kota",
           description:
             "RI-45 adalah game kasual 2D berbasis kartu yang menempatkan Anda sebagai seorang Walikota baru dengan mandat besar.",
-          highlights: ["[Fitur / pencapaian utama 1]", "[Fitur / pencapaian utama 2]", "[Fitur / pencapaian utama 3]"],
+          highlights: ["Card Games", "Simulasi", "Cozy Games"],
           techStack: ["Unity 5", "Figma", "Miro", "C#"],
           thumbnail: { src: SHARED.projectImages.project03, alt: "[Pratinjau Proyek 03]" },
           color: "mint",
@@ -557,7 +557,7 @@ export const portfolioData: PortfolioData = {
           summary: "A city management simulation game",
           description:
             "RI-45 is a casual 2D card-based game that puts you in the role of a newly appointed Mayor with a big mandate.",
-          highlights: ["[Key feature / achievement 1]", "[Key feature / achievement 2]", "[Key feature / achievement 3]"],
+          highlights: ["Card Game", "Simulation", "Cozy Game"],
           techStack: ["Unity 5", "Figma", "Miro", "C#"],
           thumbnail: { src: SHARED.projectImages.project03, alt: "RI-45 preview" },
           color: "mint",
