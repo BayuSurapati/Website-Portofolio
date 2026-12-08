@@ -248,6 +248,10 @@ export interface ContactContent {
 export interface FooterContent {
   copyright: string;
   tagline: string;
+  /** Label aksesibilitas untuk grup tautan di footer. */
+  linksLabel: string;
+  /** Tautan ikon di footer (mis. itch.io). Kosongkan array `[]` untuk menyembunyikan. */
+  links: SocialLink[];
   scrollToTopLabel: string;
 }
 

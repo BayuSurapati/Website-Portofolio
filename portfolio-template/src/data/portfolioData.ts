@@ -50,6 +50,8 @@ const SHARED = {
     instagram: "https://www.instagram.com/bayusurapati123/",
     whatsapp: "https://wa.me/6287761574626",
     website: "https://example.com",
+    // EDIT DI SINI: Halaman itch.io Anda (tampil sebagai tombol di footer).
+    itch: "https://jeanmeme.itch.io",
   },
 } as const;
 
@@ -383,6 +385,9 @@ export const portfolioData: PortfolioData = {
       // EDIT DI SINI: Teks hak cipta & tagline footer.
       copyright: `© 2026 ${SHARED.name}. Hak cipta dilindungi.`,
       tagline: "Dibuat dengan ☕ dan banyak rasa penasaran.",
+      // EDIT DI SINI: Tautan ikon di footer. Tambah item lain dengan format yang sama.
+      linksLabel: "Tautan lainnya",
+      links: [{ label: "itch.io", url: SHARED.socialLinks.itch, icon: "gamepad" }],
       scrollToTopLabel: "Kembali ke atas",
     },
   },
@@ -701,6 +706,8 @@ export const portfolioData: PortfolioData = {
     footer: {
       copyright: `© 2026 ${SHARED.name}. All rights reserved.`,
       tagline: "Made with ☕ and lots of curiosity.",
+      linksLabel: "More links",
+      links: [{ label: "itch.io", url: SHARED.socialLinks.itch, icon: "gamepad" }],
       scrollToTopLabel: "Back to top",
     },
   },
