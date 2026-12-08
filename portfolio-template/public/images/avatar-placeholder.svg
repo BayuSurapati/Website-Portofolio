@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Avatar placeholder">
+  <defs>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="3" fill="#16130f" fill-opacity="0.12"/>
+    </pattern>
+    <clipPath id="frame"><rect width="600" height="600"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="600" height="600" fill="#ffd43b"/>
+    <rect width="600" height="600" fill="url(#dots)"/>
+    <circle cx="470" cy="120" r="70" fill="#ff7ab6" stroke="#16130f" stroke-width="10"/>
+    <path d="M70 150l22 50 50 22-50 22-22 50-22-50-50-22 50-22z" fill="#fffdf8" stroke="#16130f" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M110 640c0-130 85-215 190-215s190 85 190 215" fill="#5ba8ff" stroke="#16130f" stroke-width="12"/>
+    <path d="M225 470l75 60 75-60" fill="none" stroke="#16130f" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="300" cy="285" r="118" fill="#fff6e5" stroke="#16130f" stroke-width="12"/>
+    <path d="M190 250c20-95 200-110 225 10-50-30-120-45-225-10z" fill="#16130f"/>
+    <circle cx="258" cy="298" r="13" fill="#16130f"/>
+    <circle cx="342" cy="298" r="13" fill="#16130f"/>
+    <path d="M262 342c22 22 54 22 76 0" fill="none" stroke="#16130f" stroke-width="11" stroke-linecap="round"/>
+    <circle cx="228" cy="330" r="14" fill="#ff7ab6" fill-opacity="0.7"/>
+    <circle cx="372" cy="330" r="14" fill="#ff7ab6" fill-opacity="0.7"/>
+  </g>
+</svg>
