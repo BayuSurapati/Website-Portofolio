@@ -66,7 +66,7 @@ export const portfolioData: PortfolioData = {
   id: {
     meta: {
       // EDIT DI SINI: Judul tab browser & hasil pencarian Google.
-      title: `${SHARED.name} — [Role / Headline Utama]`,
+      title: `${SHARED.name} — Game Designer`,
       // EDIT DI SINI: Deskripsi singkat untuk SEO (± 150 karakter).
       description: "[Deskripsi singkat website portofolio Anda untuk mesin pencari...]",
     },
