@@ -68,7 +68,7 @@ export const portfolioData: PortfolioData = {
       // EDIT DI SINI: Judul tab browser & hasil pencarian Google.
       title: `${SHARED.name} — Game Designer`,
       // EDIT DI SINI: Deskripsi singkat untuk SEO (± 150 karakter).
-      description: "[Deskripsi singkat website portofolio Anda untuk mesin pencari...]",
+      description: "Nyoman Bayu Website Portfolio Game Designer",
     },
 
     navbar: {
